@@ -98,12 +98,12 @@ I'm a **Computer Science & Engineering graduate (2026)** interested in Artificia
 <tr>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=node.js" width="48"/><br>
+<img src="https://skillicons.dev/icons?i=nodejs" width="48"/><br>
 <sub><b>Node.js</b></sub>
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=nexjs" width="48"/><br>
+<img src="https://skillicons.dev/icons?i=nextjs" width="48"/><br>
 <sub><b>Next.js</b></sub>
 </td>
 
@@ -113,7 +113,7 @@ I'm a **Computer Science & Engineering graduate (2026)** interested in Artificia
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=nest.js" width="48"/><br>
+<img src="https://skillicons.dev/icons?i=nestjs" width="48"/><br>
 <sub><b>Nest JS</b></sub>
 </td>
 
@@ -223,7 +223,7 @@ I'm a **Computer Science & Engineering graduate (2026)** interested in Artificia
 </td>
 
 <td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=canva" width="48"/><br>
+<img src="https://skills-icons.vercel.app/api/icons?i=canva" width="48" alt="Canva"/><br>
 <sub><b>Canva</b></sub>
 </td>
 
