@@ -25,15 +25,210 @@ I'm a **Computer Science & Engineering graduate (2026)** interested in Artificia
 
 ## 🛠️ Tech Stack
 
-**Languages:** Python · Java · C · JavaScript · HTML · CSS
+### Languages
 
-**Frontend:** React · Next.js · TypeScript · Tailwind CSS
+<table>
+<tr>
 
-**Backend & Databases:** Node.js · Express · NestJS · FastAPI · MySQL · MongoDB · PostgreSQL · Supabase
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=python" width="48"/><br>
+<sub><b>Python</b></sub>
+</td>
 
-**AI & Data:** OpenAI API · Gemini · LangChain · RAG · Qdrant · Pandas · NumPy · Power BI · Tableau
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=javascript" width="48"/><br>
+<sub><b>JavaScript</b></sub>
+</td>
 
-**Tools:** Git · GitHub · VS Code · Figma · Canva
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=c" width="48"/><br>
+<sub><b>C</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=html" width="48"/><br>
+<sub><b>HTML</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=css" width="48"/><br>
+<sub><b>CSS</b></sub>
+</td>
+
+</tr>
+</table>
+
+### Frontend
+
+<table>
+<tr>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=react" width="48"/><br>
+<sub><b>React</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=nextjs" width="48"/><br>
+<sub><b>Next.js</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=nodejs" width="48"/><br>
+<sub><b>Node.js</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=express" width="48"/><br>
+<sub><b>Express</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=tailwind" width="48"/><br>
+<sub><b>Tailwind</b></sub>
+</td>
+
+</tr>
+</table>
+
+
+### Backend & Databases 
+
+<table>
+<tr>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=node.js" width="48"/><br>
+<sub><b>Node.js</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=nexjs" width="48"/><br>
+<sub><b>Next.js</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=express" width="48"/><br>
+<sub><b>Express</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=nest.js" width="48"/><br>
+<sub><b>Nest JS</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=fastapi" width="48"/><br>
+<sub><b>FastAPI</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=mysql" width="48"/><br>
+<sub><b>MySQL</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=postgres" width="48"/><br>
+<sub><b>PostgreSQL</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=supabase" width="48"/><br>
+<sub><b>Supabase</b></sub>
+</td>
+
+</tr>
+</table>
+
+### Data Science
+
+<table>
+<tr>
+
+<td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="48"/><br>
+<sub><b>Pandas</b></sub>
+</td>
+
+<td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" width="48"/><br>
+<sub><b>NumPy</b></sub>
+</td>
+
+<td align="center" width="110">
+<img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" width="48"/><br>
+<sub><b>Seaborn</b></sub>
+</td>
+
+<td align="center" width="110">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" width="48"/><br>
+<sub><b>Matplotlib</b></sub>
+</td>
+
+</tr>
+</table>
+
+### AI & ML
+
+<table>
+<tr>
+
+<td align="center" width="130">
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" height="32"/><br>
+<sub><b>OpenAI API</b></sub>
+</td>
+
+<td align="center" width="130">
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" height="32"/><br>
+<sub><b>Gemini</b></sub>
+</td>
+
+<td align="center" width="130">
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="32"/><br>
+<sub><b>LangChain</b></sub>
+</td>
+
+<td align="center" width="130">
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" height="32"/><br>
+<sub><b>Power BI</b></sub>
+</td>
+
+<td align="center" width="130">
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" height="32"/><br>
+<sub><b>Tableau</b></sub>
+</td>
+
+</tr>
+</table>
+
+
+### Tools & Platforms
+
+<table>
+<tr>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=git" width="48"/><br>
+<sub><b>Git</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=github" width="48"/><br>
+<sub><b>GitHub</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=vscode" width="48"/><br>
+<sub><b>VS Code</b></sub>
+</td>
+
+<td align="center" width="100">
+<img src="https://skillicons.dev/icons?i=canva" width="48"/><br>
+<sub><b>Canva</b></sub>
+</td>
+
+</tr>
+</table>
 
 ---
 
