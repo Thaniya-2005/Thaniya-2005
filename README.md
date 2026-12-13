@@ -23,6 +23,13 @@ I'm a **Computer Science & Engineering graduate (2026)** interested in Artificia
 - Exploring machine learning, NLP, data analysis, and intelligent automation.
 - Open to opportunities in AI/ML, software engineering, and full-stack development.
 
+## 🏢 Organizations & Affiliations
+
+- **Yashas AI Private Limited** — Full Stack Developer Intern (October 2026–Present).
+- **Pavdhan Technologies** — Professional affiliation.
+- **Sphoorthy Engineering College (SPHN)** — B.Tech in Computer Science and Engineering (2022–2026).
+- **Jawaharlal Nehru Technological University Hyderabad (JNTUH)** — University affiliation for my B.Tech in Computer Science and Engineering (2022–2026).
+
 ## 🛠️ Tech Stack
 
 ### Languages
@@ -235,7 +242,7 @@ I'm a **Computer Science & Engineering graduate (2026)** interested in Artificia
 ## 🚀 Featured Projects
 
 ### 1. [FOLLORA](https://github.com/Thaniya-2005/FOLLORA)
-AI-powered job application management and follow-up platform. Designed to help job seekers organize applications, track progress, manage follow-ups, and review company information.
+AI-powered job application management and follow-up platform designed to help job seekers organize applications, track progress, manage follow-ups, and review company information.
 
 **Tech direction:** Next.js · TypeScript · NestJS · PostgreSQL · Supabase
 
@@ -247,38 +254,100 @@ A wellness and personal-growth social application focused on everyday routines, 
 **Tech direction:** React Native · Expo · TypeScript · Supabase
 
 ### 3. [Learn With Shikkha (LWS)](https://github.com/Thaniya-2005/LWS-Learn-With-Shikkha)
-A soft-skills and career-development learning platform with course journeys and an AI learning assistant under development.
+A soft-skills and career-development learning platform with structured course journeys and an AI learning assistant under development.
 
 **Tech direction:** Next.js · React · Supabase · Gemini · Qdrant · FastAPI
 
-### 4. [Let's Wish It (LWI)](https://github.com/Thaniya-2005/LET-S-WISH-IT)
+### 4. [Let's Wish It (LWI)](https://github.com/Thaniya-2005/LETS-WISH-IT)
 A corporate gifting and employee-engagement platform with HR, employee, vendor, and admin workflows.
 
 **Live website:** [letswishit.com](http://letswishit.com/)
 
 **Tech:** Next.js · React · TypeScript · PostgreSQL · Cashfree · Resend
 
-### 5. [FAMCARE360](https://github.com/Thaniya-2005/FAMCARE360)
+### 5. [StepUp for AI](https://github.com/Thaniya-2005/StepUp-for-AI)
+An AI learning and career-development platform project, with a React and TypeScript admin portal and dashboard experience.
+
+**Tech:** React · TypeScript
+
+### 6. [FAMCARE360](https://github.com/Thaniya-2005/FAMCARE360)
 A family health and wellness platform featuring role-aware dashboards, vital tracking, routine planning, medication adherence, appointments, and emergency SOS.
 
 **Live application:** [famcare360.embarko.app](https://famcare360.embarko.app/)
 
 **Tech:** React · TypeScript · Vite · Tailwind CSS · Supabase
 
-### 6. [Scholarship Genie — Bharat Edition](https://github.com/Thaniya-2005/SCHOLARSHIP-GENIE-BHARAT-EDITION)
+### 7. [Scholarship Genie — Bharat Edition](https://github.com/Thaniya-2005/SCHOLARSHIP-GENIE-BHARAT-EDITION)
 A project focused on making scholarship discovery and access easier for students in India.
 
-### 7. [AutoHireAI](https://github.com/Thaniya-2005/AutoHireAI)
+### 8. [AutoHireAI](https://github.com/Thaniya-2005/AutoHireAI)
 An AI-powered resume-building project designed to support job seekers with creating and improving their resumes.
 
 **Live application:** [Open AutoHireAI](https://autohire-ai-resumebuilder.lovable.app/)
 
 **Tech:** React · TypeScript · Vite
 
-### 8. [AI Study Buddy](https://github.com/Thaniya-2005/AI-STUDY-BUDDY)
+### 9. [AI Study Buddy](https://github.com/Thaniya-2005/AI-STUDY-BUDDY)
 An AI-assisted learning companion concept designed to help students explore topics and get study support.
 
 **Tech direction:** Python · OpenAI API
+
+---
+
+## 📜 Certifications & Training
+
+Listed from newest to oldest, based on the dates shown on my portfolio and LinkedIn.
+
+### 2026
+- **Artificial Intelligence & Machine Learning (AIML) Training Program** — TNS India Foundation (TNSIF), in collaboration with TASK.
+
+### 2025
+- **Tata – Cybersecurity Analyst Job Simulation** — Forage (August 2025).
+- **Python Using AI Workshop** — AI For Techies (August 2025).
+- **Data Analytics MasterClass** — NoviTech R&D (May–June 2025).
+- **Deloitte Australia – Data Analytics Job Simulation** — Forage (April 2025).
+- **SQL Using AI Workshop** — AI For Techies (April 2025).
+- **Generative AI Mastermind** — Outskill (2025).
+- **Data Visualisation: Empowering Business with Effective Insights** — Forage / Tata (2025).
+- **Generative AI Mastery Workshop** — OpenAI Academy × NxtWave (2025).
+
+### 2024
+- **Getting Started with Artificial Intelligence** — IBM (November 2024).
+- **Process Mining Virtual Internship** — NEAT, AICTE and EduSkills, supported by Celonis (April–June 2024).
+- **Accenture Nordics – Consultant Job Simulation** — Forage (May 2024).
+- **Accenture Nordics – Developer Job Simulation** — Forage (May 2024).
+- **Academic Process Mining Fundamentals** — Celonis Academy (May 2024).
+- **Rising Star – Technical** — Celonis Academy (May 2024).
+- **Introduction to HTML** — Simplilearn SkillUp (May 2024).
+- **Introduction to CSS** — Simplilearn SkillUp (May 2024).
+- **Introduction to SQL** — Simplilearn SkillUp (March 2024).
+
+### 2023
+- **Python (Basic)** — HackerRank (August 2023).
+
+---
+
+## 🏅 Achievements & Participation
+
+- **HackerRank Orchestrate — December 2026:** Developed an AI agent for the advertising campaign budget-allocation challenge and completed a final read-only submission-readiness audit. Participation entry; no placement or award is claimed.
+- **Gemini for Bharat Challenge — December 2026:** Participated in the challenge-day activities.
+- **StepUp for AI — Web Development Internship:** Completed a two-month internship (June–July 2026), gaining practical web-development experience.
+- **OpenAI Academy × NxtWave Buildathon:** Completed the Generative AI Mastery Workshop as part of the Buildathon learning programme.
+
+---
+
+## 🌟 Project Achievements
+
+### [AURAQ](https://github.com/Thaniya-2005/AURAQ)
+Developing a wellness and personal-growth social application focused on daily routines, personal progress, and building healthier lifestyle habits.
+
+### [FOLLORA](https://github.com/Thaniya-2005/FOLLORA)
+Building an AI-powered job application management platform to organize applications, manage follow-ups, and help users review company information.
+
+### [Let's Wish It](https://github.com/Thaniya-2005/LETS-WISH-IT)
+Contributed to frontend development and user experience for a corporate gifting platform, helping bring the product to a live website.
+
+**Live website:** [letswishit.com](http://letswishit.com/)
 
 ---
 
