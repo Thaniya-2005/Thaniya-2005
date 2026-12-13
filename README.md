@@ -23,13 +23,6 @@ I'm a **Computer Science & Engineering graduate (2026)** interested in Artificia
 - Exploring machine learning, NLP, data analysis, and intelligent automation.
 - Open to opportunities in AI/ML, software engineering, and full-stack development.
 
-## 🏢 Organizations & Affiliations
-
-- **Yashas AI Private Limited** — Full Stack Developer Intern (October 2026–Present).
-- **Pavdhan Technologies** — Professional affiliation.
-- **Sphoorthy Engineering College (SPHN)** — B.Tech in Computer Science and Engineering (2022–2026).
-- **Jawaharlal Nehru Technological University Hyderabad (JNTUH)** — University affiliation for my B.Tech in Computer Science and Engineering (2022–2026).
-
 ## 🛠️ Tech Stack
 
 ### Languages
@@ -291,63 +284,6 @@ An AI-powered resume-building project designed to support job seekers with creat
 An AI-assisted learning companion concept designed to help students explore topics and get study support.
 
 **Tech direction:** Python · OpenAI API
-
----
-
-## 📜 Certifications & Training
-
-Listed from newest to oldest, based on the dates shown on my portfolio and LinkedIn.
-
-### 2026
-- **Artificial Intelligence & Machine Learning (AIML) Training Program** — TNS India Foundation (TNSIF), in collaboration with the Telangana Academy for Skill and Knowledge (TASK).
-
-### 2025
-- **Tata – Cybersecurity Analyst Job Simulation** — Forage (August 2025).
-- **Python Using AI Workshop** — AI For Techies (August 2025).
-- **Data Analytics MasterClass** — NoviTech R&D (May–June 2025).
-- **Deloitte Australia – Data Analytics Job Simulation** — Forage (April 2025).
-- **SQL Using AI Workshop** — AI For Techies (April 2025).
-- **Generative AI Mastermind** — Outskill (2025).
-- **Data Visualisation: Empowering Business with Effective Insights** — Forage / Tata (2025).
-- **Generative AI Mastery Workshop** — OpenAI Academy × NxtWave (2025).
-
-### 2024
-- **Getting Started with Artificial Intelligence** — IBM SkillsBuild (November 2024).
-- **Process Mining Virtual Internship** — NEAT, AICTE and EduSkills, supported by Celonis (April–June 2024).
-- **Accenture Nordics – Consultant Job Simulation** — Forage (May 2024).
-- **Accenture Nordics – Developer Job Simulation** — Forage (May 2024).
-- **Academic Process Mining Fundamentals** — Celonis Academy (May 2024).
-- **Rising Star – Technical** — Celonis Academy (May 2024).
-- **Introduction to HTML** — Simplilearn SkillUp (May 2024).
-- **Introduction to CSS** — Simplilearn SkillUp (May 2024).
-- **Introduction to SQL** — Simplilearn SkillUp (March 2024).
-
-### 2023
-- **Python (Basic)** — HackerRank (August 2023).
-
----
-
-## 🏅 Achievements & Participation
-
-- **HackerRank Orchestrate — December 2026:** Developed an AI agent for the advertising campaign budget-allocation challenge and completed a final read-only submission-readiness audit. Participation entry; no placement or award is claimed.
-- **Gemini for Bharat Challenge — December 2026:** Participated in the challenge-day activities.
-- **StepUp for AI — Web Development Internship:** Completed a two-month internship (June–July 2026), gaining practical web-development experience.
-- **OpenAI Academy × NxtWave Buildathon:** Completed the Generative AI Mastery Workshop as part of the Buildathon learning programme.
-
----
-
-## 🌟 Project Achievements
-
-### [AURAQ](https://github.com/Thaniya-2005/AURAQ)
-Developing a wellness and personal-growth social application focused on daily routines, personal progress, and building healthier lifestyle habits.
-
-### [FOLLORA](https://github.com/Thaniya-2005/FOLLORA)
-Building an AI-powered job application management platform to organize applications, manage follow-ups, and help users review company information.
-
-### [Let's Wish It](https://github.com/Thaniya-2005/LETS-WISH-IT)
-Contributed to frontend development and user experience for a corporate gifting platform, helping bring the product to a live website.
-
-**Live website:** [letswishit.com](http://letswishit.com/)
 
 ---
 
