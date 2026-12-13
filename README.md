@@ -299,7 +299,7 @@ An AI-assisted learning companion concept designed to help students explore topi
 Listed from newest to oldest, based on the dates shown on my portfolio and LinkedIn.
 
 ### 2026
-- **Artificial Intelligence & Machine Learning (AIML) Training Program** — TNS India Foundation (TNSIF), in collaboration with TASK.
+- **Artificial Intelligence & Machine Learning (AIML) Training Program** — TNS India Foundation (TNSIF), in collaboration with the Telangana Academy for Skill and Knowledge (TASK).
 
 ### 2025
 - **Tata – Cybersecurity Analyst Job Simulation** — Forage (August 2025).
@@ -312,7 +312,7 @@ Listed from newest to oldest, based on the dates shown on my portfolio and Linke
 - **Generative AI Mastery Workshop** — OpenAI Academy × NxtWave (2025).
 
 ### 2024
-- **Getting Started with Artificial Intelligence** — IBM (November 2024).
+- **Getting Started with Artificial Intelligence** — IBM SkillsBuild (November 2024).
 - **Process Mining Virtual Internship** — NEAT, AICTE and EduSkills, supported by Celonis (April–June 2024).
 - **Accenture Nordics – Consultant Job Simulation** — Forage (May 2024).
 - **Accenture Nordics – Developer Job Simulation** — Forage (May 2024).
